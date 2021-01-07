@@ -1,0 +1,7 @@
+All NHSN users are invited to register for access to SAMS. Registration is a 3 step process:
+
+Online Registration – First, you will receive an ‘Invitation to Register’ email. This invitation will include instructions for the online registration process. During registration, you will be asked to supply some basic information about yourself. You will choose your personal SAMS password to help keep your account private and secure.
+
+Identity Verification– Once NHSN user has completed the online registration, you will receive an email with instructions for Identity Verification. In order to provide individuals with access to non-public information, U.S. law requires that the identity of potential users is first verified – this step is critical in helping to protect people’s private data and in helping to prevent information misuse. Please be assured that NHSN has made every effort to keep this necessary process as simple and non-intrusive as possible. Also be assured that your registration materials will only be used to help determine your suitability for information access and that these materials will not be shared outside of NHSN.
+
+Access Approval – Once your Identity Verification is complete, the access level most appropriate for your role will be determined and your SAMS account will be activated. SAMS will send you an account activation email with a link to the SAMS portal page where you can begin using your applications.
