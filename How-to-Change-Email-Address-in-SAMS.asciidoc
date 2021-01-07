@@ -1,8 +1,14 @@
-Go to https://sams.cdc.gov. 
+Go to https://sams.cdc.gov.
+
 Log in with your current SAMS Credentials.
+
 Click on My Profile in the upper right corner.
+
 Then from the menu on the left select Change My Email.
+
 Then just follow the prompts.
+
 You’ll have to click on the verification link you will receive at your new email address.
+
 ** It does takes about 48 hours for SAMS to process the request. (They will send you an email once completed)
 
